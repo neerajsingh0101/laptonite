@@ -252,10 +252,6 @@ rga() {
   command rg --files "$@" | command rg "$q"
 }
 
-# This will prompt a confirmation before deleting the file.
-# If you do not want confirmation then execute `/bin/rm file1 file2`.
-alias rm='rm -i -v'
-
 # yes, I occasionally 127.0.0.1 x.com
 alias hosts='sudo $EDITOR /etc/hosts'
 
