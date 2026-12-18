@@ -19,6 +19,10 @@ if command -v brew >/dev/null; then
   eval "$(brew shellenv)"
 fi
 
+# Needs HOMEBREW_PREFIX from `brew shellenv` above, so it is sourced here and
+# not next to auto_update.zshrc.
+source "$LAPTONITED/zsh/auto_upgrade_gh.zshrc"
+
 # Tell zsh where to store command history.
 HISTFILE=$HOME/.zhistory
 
