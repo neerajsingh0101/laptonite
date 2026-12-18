@@ -20,6 +20,8 @@ network, it is tried again 24 hours later.
 
 A pull plus a new shell is enough.
 
+PR [#29](https://github.com/neerajsingh0101/laptonite/pull/29)
+
 ## 2026-11-25
 
 ### Shortcuts for the NeetoAssist repo
