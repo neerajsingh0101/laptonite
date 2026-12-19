@@ -1,5 +1,27 @@
 # Changelog
 
+## 2026-12-18
+
+### gh upgrades itself once a day
+
+**Automatic**
+
+`gh` (GitHub CLI) now upgrades in the background, at most once every 24
+hours, when you open a new terminal. Before this, only `./bin/setup` upgraded
+it, and the daily laptonite update does not re-run `./bin/setup`. So `gh`
+stayed on whatever version it had at your last setup, and newer features such
+as `gh issue create --attach` (added in gh 2.99.0) were missing.
+
+It runs `brew upgrade gh` without making you wait and without printing
+anything. The output of the last run is in `~/.laptonite_gh_upgrade.log`. It
+is skipped when `gh` was not installed with Homebrew, or when your macOS
+account cannot write to Homebrew. If an upgrade fails, for example with no
+network, it is tried again 24 hours later.
+
+A pull plus a new shell is enough.
+
+PR [#29](https://github.com/neerajsingh0101/laptonite/pull/29)
+
 ## 2026-11-25
 
 ### Shortcuts for the NeetoAssist repo
