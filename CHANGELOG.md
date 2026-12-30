@@ -12,6 +12,8 @@ gave `command not found` while `cald`, `deskd` and the others worked.
 
 A pull plus a new shell is enough.
 
+PR [#30](https://github.com/neerajsingh0101/laptonite/pull/30)
+
 ## 2026-12-18
 
 ### gh upgrades itself once a day
