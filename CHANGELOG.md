@@ -12,6 +12,8 @@ gave `command not found` while `cald`, `deskd` and the others worked.
 
 A pull plus a new shell is enough.
 
+PR [#31](https://github.com/neerajsingh0101/laptonite/pull/31)
+
 ## 2026-12-30
 
 ### Shortcuts for the NeetoSocial repo
